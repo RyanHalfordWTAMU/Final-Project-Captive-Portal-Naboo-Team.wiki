@@ -14,9 +14,10 @@ Acceptance Criteria
 - A signed-out user who opens a protected admin page or the direct email download URL is prompted to sign in.
 - Signing out ends the session and prevents further access to protected admin pages until the user signs in again.
 Requirement: FR-05
-PBI 2 · Upload Advertisements
-Issue Description
 
+PBI 2 · Upload Advertisements
+
+Issue Description
 As a portal administrator, I want to upload advertisement images so that I can promote WTAMU programs and events on the guest portal. (Story Points: 5)
 
 Task Details
@@ -30,9 +31,10 @@ Acceptance Criteria
 - Unsupported file contents, images exceeding the configured limits, and click-through URLs using a scheme other than HTTP or HTTPS display a clear error and create no ad record.
 - The implementation uses the shared format definitions pending Dr. Humpherys’ confirmation of what “jiff” means in the assignment.
 Requirement: FR-06
-PBI 3 · Enable and Disable Advertisements
-Issue Description
 
+PBI 3 · Enable and Disable Advertisements
+
+Issue Description
 As a portal administrator, I want to turn advertisements on and off so that I can control which promotions are available to guests. (Story Points: 3)
 
 Task Details
@@ -45,9 +47,10 @@ Acceptance Criteria
 - A disabled ad is excluded on the next guest-page load.
 - When exactly one ad is active, the guest page displays that ad.
 Requirements: FR-07 and FR-04
-PBI 4 · Download Collected Guest Emails
-Issue Description
 
+PBI 4 · Download Collected Guest Emails
+
+Issue Description
 As a portal administrator, I want to download collected guest emails so that authorized WTAMU staff can use the records for approved follow-up. (Story Points: 3)
 
 Task Details
@@ -62,9 +65,10 @@ Acceptance Criteria
 - Spreadsheet formula characters at the start of exported values are escaped according to the shared contract.
 Requirement: FR-08
 Product owner decision: Confirm the final export format, fields, and whether a date filter is needed.
-PBI 5 · Admin Dashboard, Navigation, and Branding
-Issue Description
 
+PBI 5 · Admin Dashboard, Navigation, and Branding
+
+Issue Description
 As a portal administrator, I want a consistent desktop layout so that I can find the admin tools and see whether my actions succeeded. (Story Points: 3)
 
 Task Details
